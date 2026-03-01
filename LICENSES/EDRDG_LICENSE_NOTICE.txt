@@ -1,0 +1,12 @@
+EDRDG (JMdict / KANJIDIC2) licensing and attribution information:
+
+Licence page:
+https://www.edrdg.org/edrdg/licence.html
+
+JMdict project:
+https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
+
+KANJIDIC2 project:
+https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
+
+This repository contains data derived from JMdict and/or KANJIDIC2 in transformed application-specific form.
