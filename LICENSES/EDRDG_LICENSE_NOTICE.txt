@@ -1,5 +1,10 @@
 EDRDG (JMdict / KANJIDIC2) licensing and attribution information:
 
+Licence:
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+Full legal code: CC-BY-SA-4.0.txt (this folder)
+
 Licence page:
 https://www.edrdg.org/edrdg/licence.html
 
@@ -9,4 +14,12 @@ https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
 KANJIDIC2 project:
 https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
 
-This repository contains data derived from JMdict and/or KANJIDIC2 in transformed application-specific form.
+Acknowledgement, as EDRDG asks applications to display it:
+This application uses the JMdict and/or KANJIDIC2 dictionary files. These
+files are the property of the Electronic Dictionary Research and Development
+Group and are used in conformance with the Group's licence.
+
+This repository contains data derived from JMdict and/or KANJIDIC2 in
+transformed application-specific form, distributed under CC BY-SA 4.0.
+EDRDG's copyright in the original files is unaffected, and no copyright is
+claimed over material derived from them.
