@@ -1,0 +1,7 @@
+# SHA-256 checksums for published files
+# verify with:  sha256sum -c checksums.txt
+b3c2a611baa1affab37c2912eb15da3da51b935ae89aa8aac729b0b302b102ca  CHANGELOG.md
+f749d85ecde58fcee3a541539322be566a03c9f221c319131bc579636148fd63  NOTICE_EDRDG_DERIVED_DATA.md
+a03d77f90cfb28290c4a8c86065d3afd5d1d81c097cc4a77a5dbd04b553fd22a  README.md
+9d82172e882b779cde65c2cc8d21e06b025927fb177f43ab601f2ab7f724b2cb  exports/kanji_readings_meanings.csv
+0efb60c4168b4aab42ff79528cd59e22c025185b07a0d3facc9ce929821fbbc3  exports/vocab.csv

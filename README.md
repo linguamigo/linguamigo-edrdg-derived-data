@@ -1,38 +1,72 @@
-# Linguamigo EDRDG-derived Data
+# Linguamigo — EDRDG-derived data
 
-This repository publishes **EDRDG-derived metadata/data exports** used by the Linguamigo app (for example, vocabulary readings and meanings derived from JMdict/KANJIDIC2-based processing).
+This repository publishes the **EDRDG-derived dictionary data distributed with the
+Linguamigo app**, so that it is available under the same licence as the original
+work, as CC BY-SA 4.0 requires.
 
-## Attribution (EDRDG / JMdict / KANJIDIC2)
+It contains only EDRDG-derived material. It is not the app, not the curriculum,
+and not the study content.
 
-This application uses data derived from the **JMdict** and/or **KANJIDIC2** dictionary files. These files are the property of the **Electronic Dictionary Research and Development Group (EDRDG)** and are used in conformance with the Group’s licence.
+## Source and licence
 
-- EDRDG licence page: https://www.edrdg.org/edrdg/licence.html
-- JMdict project: https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
-- KANJIDIC2 project: https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
+| | |
+|---|---|
+| Original works | **JMdict** and **KANJIDIC2** |
+| Copyright | © Electronic Dictionary Research and Development Group (EDRDG) |
+| Licence | **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** |
+| Licence statement | https://www.edrdg.org/edrdg/licence.html |
+| JMdict project | https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project |
+| KANJIDIC2 project | https://www.edrdg.org/wiki/index.php/KANJIDIC_Project |
 
-## License
+EDRDG's acknowledgement, as they ask applications to display it:
 
-JMdict/KANJIDIC2 are distributed by EDRDG under **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** (see EDRDG licence page for details and conditions).
+> This application uses the JMdict and/or KANJIDIC2 dictionary files. These files
+> are the property of the Electronic Dictionary Research and Development Group and
+> are used in conformance with the Group's licence.
 
-## Changes Made
+Everything in this repository is derived from those files and is distributed under
+CC BY-SA 4.0. Changes were made; they are described in
+[`NOTICE_EDRDG_DERIVED_DATA.md`](NOTICE_EDRDG_DERIVED_DATA.md).
 
-The original dictionary data has been transformed into application-specific fields, including (for example):
+Note that EDRDG's licence statement adds conditions beyond stock CC BY-SA: keep
+derived copies reasonably current with upstream releases, acknowledge the source
+in documentation and on-screen, and do not claim copyright over material derived
+from their files. EDRDG's copyright in the originals is unaffected by this
+repository.
 
-- normalized readings
-- gloss/meaning fields used in app records
-- derived vocab metadata used for lessons/reviews
+## Contents
 
-## Repository Contents
+| file | rows | contents |
+|---|---|---|
+| `exports/vocab.csv` | 77 | vocabulary entries: written form, hiragana reading, English gloss, teaching level and order |
+| `exports/kanji_readings_meanings.csv` | 40 | per-kanji English meaning, on'yomi, kun'yomi and Jōyō grade, with teaching level and order |
+| `checksums.txt` | | SHA-256 for every published file |
 
-- `exports/edrdg_derived_vocab_metadata.json`  
-  EDRDG-derived vocab-related export (meanings/readings and minimal identifiers)
+Coverage matches the content the app actually publishes, and grows as new levels
+are authored. At this release that is levels 1–2.
 
-- `exports/checksums.txt`  
-  Checksums for exported files
+`onyomi` and `kunyomi` keep KANJIDIC2's conventions: on'yomi in katakana, kun'yomi
+in hiragana with `.` marking the okurigana boundary and `-` marking affix position.
 
-- `NOTICE_EDRDG_DERIVED_DATA.md`  
-  Attribution and licensing notice for redistributed derived data
+## What is deliberately not here
 
-## Scope
+- **Study content** — mnemonics, sound-alike hooks and the pedagogical framing
+  around each entry. These are original Linguamigo works, are not derived from
+  JMdict or KANJIDIC2, and are not licensed under CC BY-SA.
+- **Stroke and component data** — SVG stroke files, radical decompositions and
+  component mappings come from **KanjiVG** (© Ulrich Apel, CC BY-SA **3.0**), a
+  different work under a different licence version. Published separately at
+  [linguamigo-kanji-derived-data](https://github.com/linguamigo/linguamigo-kanji-derived-data).
+- **Audio.** Recorded and generated for Linguamigo, not from EDRDG.
+- **Application source code.**
 
-This repository is intended to publish EDRDG-derived data exports and related notices. It does not necessarily include all application code, mnemonics, curriculum sequencing, or unrelated app-specific original content.
+## Using this material
+
+You may share and adapt it, including commercially, provided you give appropriate
+credit, link to the licence, indicate if changes were made, and distribute any
+adaptation under CC BY-SA 4.0 or a compatible licence. EDRDG additionally asks
+that you acknowledge them in your own documentation and interface, and that you
+keep your copy reasonably current with their releases.
+
+Prefer a tagged release (for example `v2026-08-29`) over the branch tip if you
+need a stable reference.
